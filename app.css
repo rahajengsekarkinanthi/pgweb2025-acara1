@@ -1,0 +1,35 @@
+h1 {
+    color: blue;
+}
+
+h3 {
+    color: darkblue;
+}
+
+#p1 {
+    text-align: justify;
+    text-indent: 40px;
+    color: darkorchid;
+}
+
+.p1 {
+    text-align: justify;
+    text-indent: 40px;
+    color: darkorchid
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
